@@ -1,0 +1,25 @@
+{
+  "schema": "shumora-theme/v1",
+  "id": "cherry-blossom-light",
+  "name": "Cherry Blossom Light",
+  "version": "1.0.0",
+  "author": "nescryo",
+  "description": "Warm Hanami blossom paper palette with high-contrast sakura rose accents for Shumora.",
+  "mode": "light",
+  "colors": {
+    "surface": "#fdf7f9",
+    "sidebar": "#f6ebf0",
+    "canvas": "#f0e0e7",
+    "line": "#d6bac6",
+    "text": "#2f1f28",
+    "muted": "#6c515f",
+    "accent": "#be3c6b",
+    "accentContrast": "#fdf7f9",
+    "focus": "#9d2d57",
+    "selected": "#ebd1dc",
+    "selectedText": "#2f1f28",
+    "danger": "#c1304b",
+    "success": "#2c7852",
+    "warning": "#996012"
+  }
+}
